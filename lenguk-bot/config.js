@@ -4,7 +4,7 @@
 module.exports = {
   // The channel where the welcome embed gets posted when someone joins.
   // Right-click the channel in Discord > Copy Channel ID (needs Developer Mode on).
-  WELCOME_CHANNEL_ID: 'PUT_WELCOME_CHANNEL_ID_HERE',
+  WELCOME_CHANNEL_ID: '1521618433874071612',
 
   // Pulled from the links you shared:
   CHAT_CHANNEL_ID: '1466829685504610430',
